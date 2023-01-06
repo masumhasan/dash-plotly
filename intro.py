@@ -4,6 +4,8 @@ import dash_html_components as html
 import pandas as pd
 import plotly.express as px
 
+import utils.transport
+import utils.session
 # Load data
 df = pd.read_csv('https://raw.githubusercontent.com/plotly/datasets/master/gapminderDataFiveYear.csv')
 
